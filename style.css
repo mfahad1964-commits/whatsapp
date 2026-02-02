@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #e5ddd5;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.app {
+    width: 360px;
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+.header {
+    background: #075e54;
+    color: white;
+    padding: 15px;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-top h1 {
+    font-size: 20px;
+}
+
+.icons i {
+    margin-left: 15px;
+    cursor: pointer;
+    
+}
+
+.tabs {
+    display: flex;
+    margin-top: 15px;
+}
+
+.tab {
+    flex: 1;
+    text-align: center;
+    font-size: 14px;
+    padding: 10px 0;
+    opacity: 0.8;
+}
+
+.tab.active {
+    border-bottom: 3px solid #fff;
+    opacity: 1;
+}
+
+.chat-list {
+    background: #fff;
+}
+
+.chat {
+    display: flex;
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+.chat:hover {
+    background: #f5f5f5;
+}
+
+.avatar{
+     margin-right: 17px;
+}
+
+.avatar>img{
+    width: 60px;
+    height: 50px;
+    background: #ccc;
+    border-radius: 50%;
+    margin-right: 25px;
+}
+
+.chat-content {
+    flex: 1;
+}
+
+.chat-name {
+    font-weight: bold;
+}
+
+.chat-msg {
+    font-size: 15px;
+    color: gray;
+    margin-top: 9px;
+}
+
+.chat-meta {
+    text-align: right;
+    font-size: 12px;
+    color: gray;
+}
+
+.fab {
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+    background: #25d366;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 26px;
+}
+.avatar{
+    display: flex;
+    width: 14%;
+}
